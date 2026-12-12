@@ -1,6 +1,6 @@
 TERMINAL ZERO
 
-TERMINAL ZERO is a three level escape game where the player is trapped inside a restricted computer system and must bypass three security layers to unlock the exit.
+TERMINAL ZERO is a two level escape game where the player is trapped inside a restricted computer system and must bypass two security layers to unlock the exit.
 
 Overview:
 Players start with 3 lives. Each incorrect answer deducts one life. Use hints to make the challenge easier.
