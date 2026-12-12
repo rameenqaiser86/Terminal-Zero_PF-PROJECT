@@ -7,7 +7,7 @@ Players start with 3 lives. Each incorrect answer deducts one life. Use hints to
 
 Game Levels:
 1. Level 1 – Password Breach: Solve a randomly selected riddle to unlock the room's password.
-2. Level 2 – Hexadecimal Breaker: Decode an ASCII hexadecimal message into plain English text to open a digital safe.
+2. Level 2 – Hexadecimal Breaker: Decode an hexadecimal code into a 4 digit decimal code to open a digital safe.
 4. Level 3 – Final Level (Terminal Zero): Solve a randomly selected mathematical challenge to deactivate the main system and escape.
 
 
