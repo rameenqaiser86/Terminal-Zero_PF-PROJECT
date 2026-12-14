@@ -18,7 +18,7 @@ int rlife() {
     return life;
 }
 
-void level2();
+void level1();
 
 bool decode(int index){
     int ans;
@@ -59,7 +59,7 @@ bool decode(int index){
             }
         } else if (h =='n' || h =='N'){
             cout<<"Level Restart!"<< endl;
-            level2();
+            level1();
             return false;
         }
     }
@@ -71,10 +71,10 @@ bool decode(int index){
     return false;
 }
 
-void level2(){
+void level1(){
     int n;
     cout <<"====================================" <<endl;
-    cout <<"       TERMINAL ZERO - LEVEL 2      " <<endl;
+    cout <<"       TERMINAL ZERO - LEVEL 1      " <<endl;
     cout <<"====================================" <<endl;
     cout <<name<<" You've found a digital safe!\n"
          <<"To escape you need to convert this Hexadecimal Code into a Four Digit Decimal Code"<<endl;
@@ -108,7 +108,7 @@ void level2(){
         }
         default: {
             cout<<"Invalid choice entered.. :( \n RESTART! "<<endl;
-            level2();
+            level1();
             return;
         }
     }
@@ -124,6 +124,6 @@ int main(){
          << "Can you solve the challenges and escape TERMINAL ZERO?" << endl;
     cout << "Enter Your name!: " << endl;
     cin >> name;
-    level2();
+    level1();
     return 0;
 }
