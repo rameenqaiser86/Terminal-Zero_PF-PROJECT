@@ -13,10 +13,9 @@ const string hexahints[4] = {
 int life = 3;
 string name;
 
-int rlife() {
+int rlife(){
     --life;
-    return life;
-}
+    return life;}
 
 void level1();
 
@@ -54,7 +53,7 @@ bool decode(int index){
                 }
                 cout<<"Level failed! RESTART!"<<endl;
                 cout<<"You have " << life << " life remaining"<<endl;
-                level2();
+                level1();
                 return false; // Stops this old decode() call from continuing
             }
         } else if (h =='n' || h =='N'){
@@ -89,7 +88,7 @@ void level1(){
             break;
         }
         case 2:{
-            if (decode(n - 1)) {
+            if (decode(n - 1)){
                 cout << "Bravo! Move onto level 3!" <<endl;
             }
             break;
