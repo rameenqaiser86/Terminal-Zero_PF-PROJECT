@@ -61,6 +61,7 @@ int rlife() {
 }
 
 void level1();
+int level2();
 
 bool decode(int index) {
     int ans;
@@ -128,25 +129,29 @@ void level1() {
         case 1:{
             if (decode(n - 1)){
                 cout << "Bravo! Move onto level 3!" <<endl;
-                level2();}
+                level2();
+            }
             break;
         }
         case 2:{
             if (decode(n - 1)) {
                 cout << "Bravo! Move onto level 3!" <<endl;
-                level2();}
+                level2();
+            }
             break;
         }
         case 3:{
             if (decode(n - 1)){
                 cout << "Bravo! Move onto level 3!" <<endl;
-                level2();}
+                level2();
+            }
             break;
         }
         case 4: {
             if (decode(n - 1)){
                 cout << "Bravo! Move onto level 3!" <<endl;
-                level2();}
+                level2();
+            }
             break;
         }
         default: {
@@ -268,3 +273,4 @@ int main() {
     level1();
     return 0;
 }
+
