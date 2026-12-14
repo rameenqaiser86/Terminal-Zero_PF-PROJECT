@@ -164,7 +164,7 @@ void displayQuestion(string question)
 
 // Check whether the player's answer is correct
 bool checkAnswer(int userAnswer, int correctAnswer)
-{ return userAnswer == correctAnswer}
+{ return userAnswer == correctAnswer;}
 
 // Display a hint
 void showHint(string hint)
