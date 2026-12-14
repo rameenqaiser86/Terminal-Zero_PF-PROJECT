@@ -96,12 +96,12 @@ bool decode(int index) {
                 }
                 cout<<"Level failed! RESTART!"<<endl;
                 cout<<"You have " << life << " life remaining"<<endl;
-                level2();
+                level1();
                 return false; // Stops this old decode() call from continuing
             }
         } else if (h =='n' || h =='N') {
             cout<<"Level Restart!"<< endl;
-            level2();
+            level1();
             return false;
         }
     }
