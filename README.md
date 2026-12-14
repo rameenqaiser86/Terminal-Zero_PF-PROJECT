@@ -18,9 +18,9 @@ C++ Concepts Used:
 How to Compile & Run
 1. Clone or download the repository.
 2. Open a terminal in the project folder and compile the .cpp file:
-bash- g++ terminalzero.cpp -o terminal_zero
+bash- g++ terminalzero.cpp -o tz
 3. Run the executable:
-bash- ./terminal_zero
+bash- ./tz
 
 Team Division
 • Member 1 (Rameen Qaiser): Game introduction and Level 1 (Hexadecimal Breaker).
