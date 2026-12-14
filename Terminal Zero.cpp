@@ -1,3 +1,6 @@
+#include <iostream>
+#include <string>
+using namespace std;
 const string hexacodes[4]={"4D2","B5E","FFF","9C4"};
 const int hexaanswer[4]={1234,2910,4095,2500};
 int life =3;
@@ -210,6 +213,8 @@ void level2(){
         }
     }
 }
+
+
 
 int main(){
     cout<<"Welcome to TERMINAL ZERO. \n"
