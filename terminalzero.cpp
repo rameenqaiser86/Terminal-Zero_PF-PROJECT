@@ -128,28 +128,28 @@ void level1() {
     switch (n) {
         case 1:{
             if (decode(n - 1)){
-                cout << "Bravo! Move onto level 3!" <<endl;
+                cout << "Bravo! Move onto level 2!" <<endl;
                 level2();
             }
             break;
         }
         case 2:{
             if (decode(n - 1)) {
-                cout << "Bravo! Move onto level 3!" <<endl;
+                cout << "Bravo! Move onto level 2!" <<endl;
                 level2();
             }
             break;
         }
         case 3:{
             if (decode(n - 1)){
-                cout << "Bravo! Move onto level 3!" <<endl;
+                cout << "Bravo! Move onto level 2!" <<endl;
                 level2();
             }
             break;
         }
         case 4: {
             if (decode(n - 1)){
-                cout << "Bravo! Move onto level 3!" <<endl;
+                cout << "Bravo! Move onto level 2!" <<endl;
                 level2();
             }
             break;
@@ -220,16 +220,14 @@ int level2()
 
             if (choice == 1)
             {
-        cout << "\nRetrying the same question..." << endl;
+                cout << "\nRetrying the same question..." << endl;
                 cout << "Enter your answer: ";
-         cin >> userAnswer;
+                cin >> userAnswer;
 
-                if (checkAnswer(userAnswer, answers[randomIndex]))
-{
-             cout << "\nCORRECT! SYSTEM UNLOCKED!" << endl;
-                    cout << "You escaped TERMINAL ZERO!" << endl;
-                    return 0;
-   }
+                if (checkAnswer(userAnswer, answers[randomIndex])){
+                  cout << "\nCORRECT! SYSTEM UNLOCKED!" << endl;
+                  cout << "You escaped TERMINAL ZERO!" << endl;
+                    return 0;}
                 else
                 {
                     lives--;
@@ -239,6 +237,18 @@ int level2()
             else if (choice == 2)
             {
                 showHint(hints[randomIndex]);
+                cout << "Enter your answer: ";
+                cin >> userAnswer;
+
+                if (checkAnswer(userAnswer, answers[randomIndex])){
+                cout << "\nCORRECT! SYSTEM UNLOCKED!" << endl;
+                cout << "You escaped TERMINAL ZERO!" << endl;
+                    return 0;}
+                else
+                {
+                    lives--;
+                    cout << "Wrong Answer! Remaining Lives: " << lives << endl;
+                }
             }
             else if (choice == 3)
             {
