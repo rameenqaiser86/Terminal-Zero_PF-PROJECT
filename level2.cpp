@@ -18,18 +18,18 @@
   {// Array of mathematical questions
    string questions[12] =
       {
-          "Sarah is 30 years old. Her sister is 5 years younger. How old is her sister?",
-          "A shop has 5 boxes containing 6 items each. How many items are there?",
-          "A number multiplied by 4 equals 36. What is the number?",
-          "Ali has 50 points and loses 17. How many points remain?",
-          "What is 12 + 8 * 2?",
-          "What is 45 / 5 + 7?",
-          "What is 9 multiplied by 7?",
-          "A student has 100 marks and loses 38. How many marks remain?",
-          "What is 144 divided by 12?",
-          "What is (15 + 5) multiplied by 3?",
-          "What is 72 divided by 8?",
-          "What is 25+19?"
+        "Sarah is 30 years old. Her sister is 5 years younger. How old is her sister?",
+        "A shop has 5 boxes containing 6 items each. How many items are there?",
+        "A number multiplied by 4 equals 36. What is the number?",
+        "Ali has 50 points and loses 17. How many points remain?",
+       "What is 12 + 8 * 2?",
+        "What is 45 / 5 + 7?",
+        "What is 9 multiplied by 7?",
+        "A student has 100 marks and loses 38. How many marks remain?",           
+        "What is 144 divided by 12?",
+        "What is (15 + 5) multiplied by 3?",
+        "What is 72 divided by 8?",
+        "What is 25+19?"
       };
   
       // Array of corresponding correct answers
