@@ -29,7 +29,7 @@
           "What is 144 divided by 12?",
           "What is (15 + 5) multiplied by 3?",
           "What is 72 divided by 8?",
-          "What is 25 + 19?"
+          "What is 25+19?"
       };
   
       // Array of corresponding correct answers
