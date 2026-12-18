@@ -93,12 +93,12 @@
            if (lives == 0)
            break;
   
-              cout << "\nChoose an option:" << endl;
-              cout << "1. Retry" << endl;
-              cout << "2. Request a Hint" << endl;
-              cout << "3. Exit Game" << endl;
-              cout << "Enter your choice: ";
-              cin >> choice;
+            cout << "\nChoose an option:" << endl;
+            cout << "1. Retry" << endl;
+            cout << "2. Request a Hint" << endl;
+            cout << "3. Exit Game" << endl;
+            cout << "Enter your choice: ";
+            cin >> choice;
                 if (choice == 1)
                 {
                  cout << "\nRetrying the same question..." << endl;
