@@ -11,7 +11,7 @@ const string hexahints[4] = {
     "a quarter of 10,000.." };
 
 int life = 3;
-string name;
+ string name;
 
 int rlife(){
     --life;
