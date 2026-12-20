@@ -12,9 +12,9 @@
   
   // Display a hint
   void showHint(string hint)
-  { cout << "\nHINT: " << hint << endl;}
+   { cout << "\nHINT: " << hint << endl;}
   
-  int main()
+   int main()
   {// Array of mathematical questions
    string questions[12] =
       {
