@@ -3,15 +3,15 @@
   using namespace std;
   
   // Display a mathematical question
-  void displayQuestion(string question)
+   void displayQuestion(string question)
    { cout << "\nQUESTION: " << question << endl;}
   
   // Check whether the player's answer is correct
-  bool checkAnswer(int userAnswer, int correctAnswer)
+   bool checkAnswer(int userAnswer, int correctAnswer)
    { return userAnswer == correctAnswer;}
   
   // Display a hint
-  void showHint(string hint)
+   void showHint(string hint)
    { cout << "\nHINT: " << hint << endl;}
   
    int main()
