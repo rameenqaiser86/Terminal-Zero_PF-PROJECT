@@ -18,7 +18,7 @@ using namespace std;
     };
 
     // Array of corresponding correct answers
-    int answers[12] =
+     int answers[12] =
     {
         25, 30, 9, 33, 28, 16,
      63, 62, 12, 60, 9, 44
