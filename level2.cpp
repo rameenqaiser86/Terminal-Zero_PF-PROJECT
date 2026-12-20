@@ -63,12 +63,12 @@
       // Seed the random number generator
       srand(static_cast<unsigned int>(time(0)));
   
-      cout << "====================================" << endl;
-      cout << "       TERMINAL ZERO - LEVEL 4      " << endl;
-      cout << "====================================" << endl;
-      cout << "\nWelcome to the Final Security Level!" << endl;
-      cout << "You have 3 lives." << endl;
-      cout << "Solve the mathematical question to escape." << endl;
+       cout << "====================================" << endl;
+       cout << "       TERMINAL ZERO - LEVEL 4      " << endl;
+       cout << "====================================" << endl;
+       cout << "\nWelcome to the Final Security Level!" << endl;
+       cout << "You have 3 lives." << endl;
+       cout << "Solve the mathematical question to escape." << endl;
   
       // Continue while the player has lives remaining
       while (lives > 0)
