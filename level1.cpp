@@ -83,25 +83,25 @@ void level1(){
     switch (n){
         case 1:{
             if (decode(n - 1)){
-                cout << "Bravo! Move onto level 3!" <<endl;
+                cout << "Bravo! Move onto level 2!" <<endl;
             }
             break;
         }
         case 2:{
             if (decode(n - 1)){
-                cout << "Bravo! Move onto level 3!" <<endl;
+                cout << "Bravo! Move onto level 2!" <<endl;
             }
             break;
         }
         case 3:{
             if (decode(n - 1)){
-                cout << "Bravo! Move onto level 3!" <<endl;
+                cout << "Bravo! Move onto level 2!" <<endl;
             }
             break;
         }
         case 4: {
             if (decode(n - 1)){
-                cout << "Bravo! Move onto level 3!" <<endl;
+                cout << "Bravo! Move onto level 2!" <<endl;
             }
             break;
         }
