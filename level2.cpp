@@ -64,7 +64,7 @@
       srand(static_cast<unsigned int>(time(0)));
   
        cout << "====================================" << endl;
-       cout << "       TERMINAL ZERO - LEVEL 4      " << endl;
+       cout << "       TERMINAL ZERO - LEVEL 2      " << endl;
        cout << "====================================" << endl;
        cout << "\nWelcome to the Final Security Level!" << endl;
        cout << "You have 3 lives." << endl;
