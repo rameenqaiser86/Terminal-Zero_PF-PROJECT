@@ -16,7 +16,7 @@
   
    int main()
   {// Array of mathematical questions
-   string questions[12] =
+    string questions[12] =
       {
         "Sarah is 30 years old. Her sister is 5 years younger. How old is her sister?",
         "A shop has 5 boxes containing 6 items each. How many items are there?",
@@ -72,7 +72,7 @@
   
       // Continue while the player has lives remaining
       while (lives > 0)
-      {
+        {
           // Select a random question
           randomIndex = rand() % 12;
           displayQuestion(questions[randomIndex]);
@@ -84,14 +84,13 @@
               cout << "\nCORRECT ANSWER!" << endl;
               cout << "Security System Unlocked!" << endl;
               cout << "Congratulations! You escaped TERMINAL ZERO!" << endl;
-              return 0;
-          }
+              return 0;}
           else{
-           lives--;
-           cout << "\nWRONG ANSWER!" << endl;
-           cout << "Remaining Lives: " << lives << endl;
-           if (lives == 0)
-           break;
+            lives--;
+            cout << "\nWRONG ANSWER!" << endl;
+            cout << "Remaining Lives: " << lives << endl;
+            if (lives == 0){
+              break;}
   
             cout << "\nChoose an option:" << endl;
             cout << "1. Retry" << endl;
@@ -99,40 +98,36 @@
             cout << "3. Exit Game" << endl;
             cout << "Enter your choice: ";
             cin >> choice;
-                if (choice == 1)
-                {
-                 cout << "\nRetrying the same question..." << endl;
-                 cout << "Enter your answer: ";
-                 cin >> userAnswer;
-                 if (checkAnswer(userAnswer, answers[randomIndex]))
-                 {
-                  cout << "\nCORRECT! SYSTEM UNLOCKED!" << endl;
-                  cout << "You escaped TERMINAL ZERO!" << endl;
-                  return 0;}
-                 else {
-                  lives--;
+            if (choice == 1)
+            {
+               cout << "\nRetrying the same question..." << endl;
+               cout << "Enter your answer: ";
+               cin >> userAnswer;
+               if (checkAnswer(userAnswer, answers[randomIndex])) {
+                cout << "\nCORRECT! SYSTEM UNLOCKED!" << endl;
+                cout << "You escaped TERMINAL ZERO!" << endl;
+                return 0;}
+               else {
+                lives--;
+                cout << "Wrong Answer! Remaining Lives: " << lives << endl;}
+              }
+              else if (choice == 2){
+                showHint(hints[randomIndex]);
+                cout << "Enter your answer: ";
+                cin >> userAnswer;
+                if (checkAnswer(userAnswer, answers[randomIndex])){
+                     cout << "\nCORRECT! SYSTEM UNLOCKED!" << endl;
+                     cout << "You escaped TERMINAL ZERO!" << endl;
+                     return 0;}
+                 else{
+                   lives--;
                   cout << "Wrong Answer! Remaining Lives: " << lives << endl;}
-                }
-                else if (choice == 2){
-                      showHint(hints[randomIndex]);
-                      cout << "Enter your answer: ";
-                      cin >> userAnswer;
-                    if (checkAnswer(userAnswer, answers[randomIndex])){
-                           cout << "\nCORRECT! SYSTEM UNLOCKED!" << endl;
-                           cout << "You escaped TERMINAL ZERO!" << endl;
-                           return 0;}
-                    else
-                       {
-                            lives--;
-                            cout << "Wrong Answer! Remaining Lives: " << lives << endl;
-                       }
-                   }
-            else if (choice == 3){
-             
-             cout << "\nYou exited the game." << endl;
-             return 0; }
-            else {
-             cout << "Invalid Choice!" << endl;}
+              }
+              else if (choice == 3){
+                cout << "\nYou exited the game." << endl;
+                return 0; }
+              else {
+                cout << "Invalid Choice!" << endl;}
           }
       }
   
