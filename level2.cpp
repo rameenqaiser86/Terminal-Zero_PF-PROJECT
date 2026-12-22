@@ -61,7 +61,6 @@
       int randomIndex;
   
       // Seed the random number generator
-      srand(static_cast<unsigned int>(time(0)));
   
        cout << "====================================" << endl;
        cout << "       TERMINAL ZERO - LEVEL 2      " << endl;
