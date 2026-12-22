@@ -178,8 +178,6 @@ void showHint(string hint)
 int level2()
 {
     // Seed the random number generator
-    srand(static_cast<unsigned int>(time(0)));
-
     cout << "====================================" << endl;
     cout << "       TERMINAL ZERO - LEVEL 2      " << endl;
     cout << "====================================" << endl;
